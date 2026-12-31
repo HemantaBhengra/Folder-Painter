@@ -4,9 +4,9 @@ Changes the color of folder icons in Windows 11 File Explorer.
 
 ## Run it
 
-Double-click `publish\FolderPainter.exe`. There is nothing to install, it doesn't need administrator rights, and .NET is built in. You can move the file anywhere.
+Download `FolderPainter.exe` from the [latest release](https://github.com/HemantaBhengra/Folder-Painter/releases/latest) and double-click it. There is nothing to install, it doesn't need administrator rights, and .NET is built in. You can move the file anywhere.
 
-The `.exe` isn't stored in the repository. If you downloaded the source code, [build it](#build-it) first.
+If you [build it yourself](#build-it), the file is `publish\FolderPainter.exe`.
 
 1. Drop folders into the window, or choose **Browse**.
 2. Pick one of the 12 colors, open the **Color picker**, or type a hex code.
